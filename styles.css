@@ -11,18 +11,20 @@
   --black-soft: #131313;
   --black-elevated: #181818;
   --ivory: #F6F1E7;
-  --ivory-soft: #EFE9DC;
+  --ivory-soft: #ECE4D5;
   --gold: #C6A15B;
-  --gold-hairline: rgba(198, 161, 91, 0.34);
-  --gold-hairline-subtle: rgba(198, 161, 91, 0.2);
+  --gold-on-ivory: #826328;
+  --gold-hairline: rgba(198, 161, 91, 0.48);
+  --gold-hairline-subtle: rgba(198, 161, 91, 0.28);
+  --gold-hairline-ivory: rgba(130, 99, 40, 0.36);
 
   --ink-on-dark: #F6F1E7;
-  --ink-on-dark-muted: rgba(246, 241, 231, 0.68);
-  --ink-on-dark-faint: rgba(246, 241, 231, 0.44);
+  --ink-on-dark-muted: rgba(246, 241, 231, 0.84);
+  --ink-on-dark-faint: rgba(246, 241, 231, 0.72);
 
   --ink-on-ivory: #0B0B0B;
-  --ink-on-ivory-muted: rgba(11, 11, 11, 0.68);
-  --ink-on-ivory-faint: rgba(11, 11, 11, 0.45);
+  --ink-on-ivory-muted: rgba(11, 11, 11, 0.82);
+  --ink-on-ivory-faint: rgba(11, 11, 11, 0.68);
 
   --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
   --font-sans: 'Jost', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
@@ -195,6 +197,37 @@ select {
   color: var(--ink-on-ivory);
 }
 
+.section--ivory .eyebrow,
+.section--ivory .wordmark__secondary,
+.section--ivory .name-reasons__num,
+.section--ivory .change-card__icon,
+.section--ivory .timeline-stage__step,
+.section--ivory .investment-running__heading {
+  color: var(--gold-on-ivory);
+}
+
+.section--ivory .hairline,
+.section-divider--ivory .hairline,
+.section--ivory .name-transition__bridge,
+.section--ivory .timeline-track::before {
+  background-color: var(--gold-hairline-ivory);
+}
+
+.section--ivory .change-card,
+.section--ivory .outcomes-list__item,
+.section--ivory .investment-card,
+.section--ivory .investment-ownership {
+  border-color: var(--gold-hairline-ivory);
+}
+
+.section--ivory .timeline-stage__node {
+  border-color: var(--gold-on-ivory);
+}
+
+.section--ivory .mono-domain {
+  border-bottom-color: var(--gold-on-ivory);
+}
+
 .section-divider--ivory {
   background-color: var(--ivory);
 }
@@ -340,12 +373,13 @@ select {
 
 .btn--dark-outline {
   color: var(--black);
-  border-color: var(--gold);
+  border-color: var(--gold-on-ivory);
 }
 
 .btn--dark-outline:hover,
 .btn--dark-outline:focus-visible {
   background-color: var(--gold);
+  border-color: var(--gold);
   color: var(--black);
   outline: none;
 }
@@ -840,7 +874,7 @@ select {
 }
 
 .mock-eyebrow--dark {
-  color: #8f7138;
+  color: var(--gold-on-ivory);
 }
 
 /* Mock Hero */
@@ -955,7 +989,8 @@ select {
 }
 
 .photo-placeholder__label {
-  font-size: 0.62rem;
+  font-size: 0.64rem;
+  font-weight: 400;
   letter-spacing: 0.24em;
   text-transform: uppercase;
   color: var(--ink-on-ivory-faint);
@@ -1015,11 +1050,12 @@ select {
 .mock-filter {
   padding: 0.35rem 0.75rem;
   font-size: 0.65rem;
+  font-weight: 400;
   letter-spacing: 0.16em;
   text-transform: uppercase;
   background: transparent;
-  border: 1px solid rgba(11, 11, 11, 0.18);
-  color: var(--ink-on-ivory-muted);
+  border: 1px solid rgba(11, 11, 11, 0.32);
+  color: var(--black);
   cursor: pointer;
   transition: all 0.3s var(--ease-luxury);
 }
